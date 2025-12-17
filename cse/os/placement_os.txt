@@ -1,0 +1,22 @@
+OPERATING SYSTEMS – PLACEMENT PREPARATION NOTES
+
+Important Topics:
+- Process vs Thread
+- Deadlock and starvation
+- Scheduling algorithms
+- Memory management
+
+Interview Questions:
+1. Difference between process and thread?
+2. What causes deadlock?
+3. What is virtual memory?
+4. Explain semaphore.
+
+Tips:
+- Always give real-time examples
+- Explain concepts with diagrams
+- Mention advantages and disadvantages
+
+Common Mistakes:
+- Confusing deadlock with starvation
+- Ignoring scheduling criteria

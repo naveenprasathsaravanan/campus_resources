@@ -1,0 +1,22 @@
+OPERATING SYSTEMS – PREVIOUS YEAR QUESTIONS (2023)
+
+Part A (2 Marks)
+1. Define process.
+2. What is a system call?
+3. Define deadlock.
+4. What is context switching?
+
+Part B (5 Marks)
+1. Explain CPU scheduling algorithms.
+2. Discuss the Banker's algorithm with an example.
+3. Explain paging and segmentation.
+
+Part C (10 Marks)
+1. Explain deadlock detection and recovery in detail.
+2. Describe process synchronization using semaphores.
+3. Explain virtual memory and page replacement algorithms.
+
+Frequently Repeated Topics:
+- Deadlock conditions
+- CPU scheduling
+- Memory management

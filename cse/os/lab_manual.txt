@@ -1,0 +1,49 @@
+OPERATING SYSTEMS LAB MANUAL
+
+Experiment 1: Process Creation using fork()
+
+Aim:
+To understand process creation in UNIX using the fork() system call.
+
+Description:
+The fork() system call creates a new process by duplicating the calling process.
+The newly created process is called the child process.
+
+Algorithm:
+1. Start the program
+2. Call fork()
+3. Check return value
+4. Parent prints its PID
+5. Child prints its PID
+6. End
+
+Expected Output:
+Parent and child process IDs are displayed.
+
+Experiment 2: CPU Scheduling – FCFS
+
+Aim:
+To simulate First Come First Serve scheduling.
+
+Steps:
+1. Take process burst times
+2. Execute processes in arrival order
+3. Calculate waiting time and turnaround time
+
+Observation:
+FCFS is simple but may cause long waiting times.
+
+Experiment 3: Deadlock Avoidance
+
+Aim:
+To study deadlock conditions and avoidance techniques.
+
+Theory:
+Deadlock occurs when four conditions hold:
+1. Mutual exclusion
+2. Hold and wait
+3. No preemption
+4. Circular wait
+
+Conclusion:
+Deadlocks reduce system performance and must be avoided.
